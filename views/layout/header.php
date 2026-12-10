@@ -4,8 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= e($title ?? 'Budget Tracker') ?> | Budget Tracker</title>
+    <meta name="description" content="Track your personal budget and daily expenses: add, edit and review spending by category and month.">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/validation.js"></script>
+    <script src="js/validation.js" defer></script>
 </head>
 <body>
 <header class="topbar">
